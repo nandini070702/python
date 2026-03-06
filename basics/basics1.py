@@ -103,4 +103,27 @@ if temperature > 30 or temperature < 0:
 x = 5
 if not x > 10:
     print("x is not greater than 10")
-    
+
+
+#error handling
+try:
+    result = 10 / 0
+except ZeroDivisionError:
+    print("Cannot divide by zero") #logical error
+except Exception as e:
+    print("An error occurred:", e)  #general exception handling
+  
+
+  
+try:
+    num = int(input("Enter number: "))
+    result = 100 / num
+except ValueError:
+    print("Invalid input")
+except ZeroDivisionError:
+    print("Division by zero not allowed")
+else:                #else block
+    print("Result:", result)
+finally:                 #finally block
+    print("Program finished")  
+
