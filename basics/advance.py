@@ -38,15 +38,15 @@ def my_decorator(func):
 
 
 #decorator with arguments
-def my_decorator(func):
+def my_decorator(func):      #decorator function that takes a function as an argument
     def wrapper(a, b):
         print("Before execution")
-        result = func(a, b)
+        result = func(a, b)     
         print("After execution")
         return result
-    return wrapper
+    return wrapper     
 
-@my_decorator
+@my_decorator     
 def add(x, y):
     return x + y
 print(add(5, 3))
@@ -55,7 +55,7 @@ print(add(5, 3))
 #execute time deorator
 import time
 def timer(func):
-    def wrapper(*args, **kwargs):
+    def wrapper(*args, **kwargs):    #wrapper function that accepts any number of arguments and keyword arguments
         start = time.time()
         result = func(*args, **kwargs)
         end = time.time()
@@ -120,7 +120,7 @@ for num in count_up_to(5):
 
 #using next() with generators
 def numbers():
-    yield 10
+    yield 10      #yield allows the function to return a value and pause its execution, resuming from the same point when next() is called again
     yield 20
     yield 30
 

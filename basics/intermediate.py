@@ -44,13 +44,9 @@ def test():
     print(x)
 
 test()
-
-
 x = 5     #global variable
-
 def show():
     print(x)
-
 show()
 
 

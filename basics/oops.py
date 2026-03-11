@@ -198,7 +198,7 @@ class PayPal(Payment):            #derived class implementing the abstract metho
     def pay(self, amount):
         print("Paid", amount, "using PayPal")
 
-class UPI(Payment):               #derived class implementing the abstract method
+class UPI(Payment):               #derivedclass implementing the abstract method
     def pay(self, amount):
         print("Paid", amount, "using UPI")
 
